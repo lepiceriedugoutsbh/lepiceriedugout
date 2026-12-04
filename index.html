@@ -1574,6 +1574,13 @@ footer{background:#060402;padding:4rem 0 2rem;border-top:1px solid rgba(184,146,
 .popup-duo-item img { aspect-ratio:2/3; object-fit:contain; background:#0a0806; }
 .popup-duo-item .popup-soiree-cta { font-size:.62rem; letter-spacing:.15em; padding:.75rem .4rem; }
 .popup-duo-hh { text-align:center; color:#f5ead2; font-size:.8rem; margin-top:.9rem; line-height:1.5; }
+.popup-week-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem; }
+.popup-week-item { border:1px solid rgba(212,169,79,.35); background:radial-gradient(ellipse at top,rgba(184,146,74,.15),#120e0b 75%); padding:1.4rem 1rem 1rem; text-align:center; display:flex; flex-direction:column; gap:.5rem; }
+.pw-day { font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); }
+.pw-title { font-family:'Cormorant Garamond',serif; font-size:1.6rem; color:#f5ead2; line-height:1.15; }
+.pw-sub { font-size:.78rem; color:rgba(245,234,210,.75); flex:1; }
+.popup-week-item .popup-soiree-cta { font-size:.6rem; letter-spacing:.12em; padding:.7rem .4rem; }
+@media (max-width:600px) { .popup-week-grid { grid-template-columns:1fr; } .pw-title { font-size:1.35rem; } }
 @media (max-width:520px) { .popup-duo-grid { gap:.5rem; } .popup-duo-item .popup-soiree-cta { font-size:.55rem; letter-spacing:.08em; } .popup-duo-hh { font-size:.72rem; } }
 
 </style>
@@ -1984,60 +1991,84 @@ document.addEventListener('keydown',function(e){ var lb=document.getElementById(
     </div>
 
     
-    <!-- ═══ SOIRÉES DE NOVEMBRE ═══ -->
+    <!-- ═══ SOIRÉES DE DÉCEMBRE ═══ -->
     <div class="reveal" style="margin-bottom:4rem;">
       <div class="mai-banner">
-        <div class="mai-poster-wrap">
-          <img src="images/affiche-novembre.jpg" alt="Programme des soirées de novembre — L'Épicerie du Goût" class="mai-poster-img">
+        <div class="mai-poster-wrap" style="aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;background:radial-gradient(ellipse at top,rgba(184,146,74,0.18),#120e0b 70%);">
+          <span style="font-size:2.4rem;margin-bottom:.8rem;">✨🎄✨</span>
+          <span style="font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);">Programme</span>
+          <span style="font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,5vw,3.4rem);font-style:italic;color:var(--light-gold);line-height:1.1;margin:.4rem 0 1rem;">Décembre</span>
+          <span style="width:40px;height:1px;background:var(--gold);opacity:.5;margin-bottom:1rem;"></span>
+          <span style="font-size:.8rem;color:var(--cream);line-height:1.7;font-weight:300;">Soirées tous les vendredis,<br>samedis &amp; dimanches<br>Happy Hours 18h–19h</span>
         </div>
         <div class="mai-content">
           <p class="section-label" style="color:var(--gold);">Programme du mois</p>
-          <h3 style="font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.2rem);font-weight:300;line-height:1.1;margin-bottom:.5rem;">Les Soirées<br><em style="font-style:italic;color:var(--light-gold);">de Novembre</em></h3>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.2rem);font-weight:300;line-height:1.1;margin-bottom:.5rem;">Les Soirées<br><em style="font-style:italic;color:var(--light-gold);">de Décembre</em></h3>
           <div style="width:40px;height:1px;background:var(--gold);opacity:.4;margin:1.2rem 0;"></div>
           <div class="mai-events">
-            <div class="mai-event flyer-link" role="button" tabindex="0" data-flyer="images/flyers/scene-ouverte.jpg" onclick="openFlyer(this)" onkeydown="if(event.key==='Enter')openFlyer(this)">
-              <span class="mai-date">Ven 06 Novembre</span>
+            <div class="mai-event">
+              <span class="mai-date">Ven 04 Déc</span>
               <span class="mai-sep">—</span>
-              <span class="mai-name">🎤 Scène Ouverte</span>
+              <span class="mai-name">🔮 Soirée Mentaliste</span>
             </div>
-            <div class="mai-event flyer-link" role="button" tabindex="0" data-flyer="images/flyers/karaoke.jpg" onclick="openFlyer(this)" onkeydown="if(event.key==='Enter')openFlyer(this)">
-              <span class="mai-date">Sam 07 Novembre</span>
+            <div class="mai-event">
+              <span class="mai-date">Sam 05 Déc</span>
               <span class="mai-sep">—</span>
               <span class="mai-name">🎙️ Karaoké</span>
             </div>
-            <div class="mai-event flyer-link" role="button" tabindex="0" data-flyer="images/flyers/paranormale.jpg" onclick="openFlyer(this)" onkeydown="if(event.key==='Enter')openFlyer(this)">
-              <span class="mai-date">Ven 13 Novembre</span>
+            <div class="mai-event">
+              <span class="mai-date">Dim 06 Déc</span>
               <span class="mai-sep">—</span>
-              <span class="mai-name">🔮 Soirée Paranormale</span>
+              <span class="mai-name">🎸 Jam Session avec Willy Caïd</span>
             </div>
-            <div class="mai-event flyer-link" role="button" tabindex="0" data-flyer="images/flyers/backgammon-jura.jpg" onclick="openFlyer(this)" onkeydown="if(event.key==='Enter')openFlyer(this)">
-              <span class="mai-date">Sam 14 Novembre</span>
+            <div class="mai-event">
+              <span class="mai-date">Ven 11 Déc</span>
               <span class="mai-sep">—</span>
-              <span class="mai-name">🎲 Apéro Backgammon & Vins du Jura</span>
+              <span class="mai-name">🎵 Blind Test de Noël</span>
             </div>
-            <div class="mai-event flyer-link" role="button" tabindex="0" data-flyer="images/flyers/beaujolais-happy-hour.jpg" onclick="openFlyer(this)" onkeydown="if(event.key==='Enter')openFlyer(this)">
-              <span class="mai-date">Ven 20 Novembre</span>
+            <div class="mai-event">
+              <span class="mai-date">Sam 12 Déc</span>
               <span class="mai-sep">—</span>
-              <span class="mai-name">🍷 Happy Hour Beaujolais Nouveau · 18h–19h</span>
+              <span class="mai-name">🎲 Apéro Backgammon · bouteille + planche tapas pour 2 : 45 €</span>
             </div>
-            <div class="mai-event flyer-link" role="button" tabindex="0" data-flyer="images/flyers/electro.jpg" onclick="openFlyer(this)" onkeydown="if(event.key==='Enter')openFlyer(this)">
-              <span class="mai-date">Sam 21 Novembre</span>
+            <div class="mai-event">
+              <span class="mai-date">Dim 13 Déc</span>
               <span class="mai-sep">—</span>
-              <span class="mai-name">🎧 Soirée Électro · DJ Guillaume Mas</span>
+              <span class="mai-name">🃏 Soirée Jeux de société & Time's Up</span>
             </div>
-            <div class="mai-event flyer-link" role="button" tabindex="0" data-flyer="images/flyers/bingo.jpg" onclick="openFlyer(this)" onkeydown="if(event.key==='Enter')openFlyer(this)">
-              <span class="mai-date">Ven 27 Novembre</span>
+            <div class="mai-event">
+              <span class="mai-date">Ven 18 Déc</span>
               <span class="mai-sep">—</span>
-              <span class="mai-name">🎰 Soirée Bingo</span>
+              <span class="mai-name">🎶 Concert</span>
             </div>
-            <div class="mai-event flyer-link" role="button" tabindex="0" data-flyer="images/flyers/tattoo-flash.jpg" onclick="openFlyer(this)" onkeydown="if(event.key==='Enter')openFlyer(this)">
-              <span class="mai-date">Sam 28 Novembre</span>
+            <div class="mai-event">
+              <span class="mai-date">Sam 19 Déc</span>
               <span class="mai-sep">—</span>
-              <span class="mai-name">🎨 Soirée Tattoo Flash</span>
+              <span class="mai-name">🦪 Soirée Huîtres & Champagne</span>
+            </div>
+            <div class="mai-event">
+              <span class="mai-date">Dim 20 Déc</span>
+              <span class="mai-sep">—</span>
+              <span class="mai-name">🎁 Journée Cadeaux gourmands de Noël</span>
+            </div>
+            <div class="mai-event">
+              <span class="mai-date">24 & 25 Déc</span>
+              <span class="mai-sep">—</span>
+              <span class="mai-name">🎄 Fermé pour Noël</span>
+            </div>
+            <div class="mai-event">
+              <span class="mai-date">Sam 26 Déc</span>
+              <span class="mai-sep">—</span>
+              <span class="mai-name">🔑 Escape Game de Noël</span>
+            </div>
+            <div class="mai-event">
+              <span class="mai-date">Dim 27 Déc</span>
+              <span class="mai-sep">—</span>
+              <span class="mai-name">☕ Apéro Cocooning</span>
             </div>
           </div>
           <div class="mai-cta">
-            <span>Tous les vendredis &amp; samedis dès 19h · <a class="flyer-link" role="button" tabindex="0" data-flyer="images/flyers/happy-hours.jpg" onclick="openFlyer(this)" style="color:var(--gold);text-decoration:underline;"><span class="mai-name">Happy Hours</span></a> du mardi au samedi, 18h–19h</span>
+            <span>Soirées dès 19h · <a class="flyer-link" role="button" tabindex="0" data-flyer="images/flyers/happy-hours.jpg" onclick="openFlyer(this)" style="color:var(--gold);text-decoration:underline;"><span class="mai-name">Happy Hours</span></a> du mardi au samedi, 18h–19h</span>
             <a href="https://wa.me/590690302514" target="_blank" rel="noopener" style="display:inline-block;margin-top:1rem;padding:.7rem 1.8rem;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;transition:all .3s;" onmouseover="this.style.background='var(--gold)';this.style.color='#1A1410'" onmouseout="this.style.background='transparent';this.style.color='var(--gold)'">
               Réserver → 0690 30 25 14
             </a>
@@ -3108,18 +3139,28 @@ document.addEventListener('keydown', function(e) { if (e.key === 'Escape') close
 </script>
 
 <!-- POPUP ÉVÉNEMENT DE LA SEMAINE — modifier image, textes et data-until chaque semaine -->
-<div class="popup-soiree" id="popup-soiree" data-until="2026-11-29T02:00:00-04:00" data-id="semaine-2026-11-23">
-  <div class="popup-soiree-inner popup-duo">
+<div class="popup-soiree" id="popup-soiree" data-until="2026-12-07T02:00:00-04:00" data-id="semaine-2026-11-30">
+  <div class="popup-soiree-inner popup-duo popup-week">
     <button class="popup-soiree-close" onclick="closePopupSoiree()" aria-label="Fermer">✕</button>
     <div class="popup-duo-title"><span data-key="popup_week_title">Cette semaine à l'Épicerie</span></div>
-    <div class="popup-duo-grid">
-      <div class="popup-duo-item">
-        <img src="images/flyers/bingo.jpg" alt="Soirée Bingo — vendredi 27 novembre, dès 19h">
-        <a class="popup-soiree-cta" href="https://wa.me/590690302514?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20pour%20la%20soir%C3%A9e%20Bingo%20du%20vendredi%2027%20novembre%20!" target="_blank" rel="noopener"><span data-key="popup_cta_fri">💬 Réserver vendredi</span></a>
+    <div class="popup-week-grid">
+      <div class="popup-week-item">
+        <div class="pw-day">Vendredi 4 décembre</div>
+        <div class="pw-title">🔮 Soirée Mentaliste</div>
+        <div class="pw-sub">Dès 19h · il lira dans vos pensées</div>
+        <a class="popup-soiree-cta" href="https://wa.me/590690302514?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20pour%20la%20soir%C3%A9e%20Mentaliste%20du%20vendredi%204%20d%C3%A9cembre%20%21" target="_blank" rel="noopener"><span data-key="popup_cta_fri">💬 Réserver vendredi</span></a>
       </div>
-      <div class="popup-duo-item">
-        <img src="images/flyers/tattoo-flash.jpg" alt="Apéro Tattoo Flash avec Karas Tattoo — samedi 28 novembre, à partir de 18h">
-        <a class="popup-soiree-cta" href="https://wa.me/590690302514?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20pour%20la%20soir%C3%A9e%20Tattoo%20Flash%20du%20samedi%2028%20novembre%20!" target="_blank" rel="noopener"><span data-key="popup_cta_sat">💬 Réserver samedi</span></a>
+      <div class="popup-week-item">
+        <div class="pw-day">Samedi 5 décembre</div>
+        <div class="pw-title">🎙️ Karaoké</div>
+        <div class="pw-sub">Dès 19h · micro ouvert à tous</div>
+        <a class="popup-soiree-cta" href="https://wa.me/590690302514?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20pour%20le%20Karaok%C3%A9%20du%20samedi%205%20d%C3%A9cembre%20%21" target="_blank" rel="noopener"><span data-key="popup_cta_sat">💬 Réserver samedi</span></a>
+      </div>
+      <div class="popup-week-item">
+        <div class="pw-day">Dimanche 6 décembre</div>
+        <div class="pw-title">🎸 Jam Session</div>
+        <div class="pw-sub">Avec Willy Caïd · dès 19h</div>
+        <a class="popup-soiree-cta" href="https://wa.me/590690302514?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20pour%20la%20Jam%20Session%20du%20dimanche%206%20d%C3%A9cembre%20%21" target="_blank" rel="noopener"><span data-key="popup_cta_sun">💬 Réserver dimanche</span></a>
       </div>
     </div>
     <div class="popup-duo-hh"><span data-key="popup_hh">Happy Hours du mardi au samedi, 18h–19h : un verre acheté, un verre offert</span></div>
@@ -3328,6 +3369,7 @@ var LANG = {
     "popup_week_title": "Cette semaine à l'Épicerie",
     "popup_cta_fri": "💬 Réserver vendredi",
     "popup_cta_sat": "💬 Réserver samedi",
+    "popup_cta_sun": "💬 Réserver dimanche",
     "popup_hh": "Happy Hours du mardi au samedi, 18h–19h : un verre acheté, un verre offert",
 
     // Footer
@@ -3532,6 +3574,7 @@ var LANG = {
     "popup_week_title": "This week at the Épicerie",
     "popup_cta_fri": "💬 Book Friday",
     "popup_cta_sat": "💬 Book Saturday",
+    "popup_cta_sun": "💬 Book Sunday",
     "popup_hh": "Happy Hours Tuesday to Saturday, 6–7pm: buy one glass, get one free",
 
     // Footer
