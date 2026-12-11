@@ -155,7 +155,7 @@ nav.scrolled{background:rgba(13,10,8,0.98);padding:1rem 4rem;border-bottom:1px s
 .hero-sep-diamond{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);}
 .hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,2.2vw,1.6rem);font-weight:300;font-style:italic;color:rgba(245,240,232,.6);margin-bottom:.6rem;animation:fadeUp 1s ease .9s both;}
 .hero-loc{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);opacity:.7;animation:fadeUp 1s ease 1s both;}
-.hero-ctas{display:flex;gap:1rem;justify-content:center;margin-top:2.5rem;animation:fadeUp 1s ease 1.1s both;}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2.5rem;animation:fadeUp 1s ease 1.1s both;}
 .btn-outline{padding:.9rem 2.2rem;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;transition:all .3s;}
 .btn-outline:hover{background:var(--gold);color:var(--dark);}
 .btn-fill{padding:.9rem 2.2rem;background:var(--wine);color:var(--cream);text-decoration:none;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--wine);transition:all .3s;}
@@ -1597,6 +1597,7 @@ footer{background:#060402;padding:4rem 0 2rem;border-top:1px solid rgba(184,146,
     <li><a href="#winebar"><span data-key="nav_winebar">Wine Bar</span></a></li>
     <li><a href="#horaires"><span data-key="nav_horaires">Horaires</span></a></li>
     <li><a href="#contact"><span data-key="nav_contact">Contact</span></a></li>
+    <li><a href="/casher/"><span data-key="nav_casher">Épicerie casher</span></a></li>
   </ul>
   <div class="lang-switcher">
     <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">FR</button>
@@ -1615,6 +1616,7 @@ footer{background:#060402;padding:4rem 0 2rem;border-top:1px solid rgba(184,146,
     <div class="galerie-header reveal">
       <span class="section-label"><span data-key="galerie_label">Bienvenue chez nous</span></span>
       <h2 class="section-title"><span data-key="galerie_title1">Votre Épicerie Fine</span><br><em><span data-key="galerie_title2">& Bar à Vins</span></em></h2>
+      <a href="/casher/" class="btn-outline" style="display:inline-block;margin-top:1.4rem"><span data-key="casher_cta">Notre épicerie casher en ligne →</span></a>
     </div>
   </div>
   <div class="galerie-row-1">
@@ -1689,6 +1691,7 @@ document.addEventListener('keydown',function(e){ var lb=document.getElementById(
     <div class="hero-ctas">
       <a href="#soirees" class="btn-fill">Nos soirées</a>
       <a href="#winebar" class="btn-outline"><span data-key="nav_winebar">Wine Bar</span></a>
+      <a href="/casher/" class="btn-outline"><span data-key="nav_casher">Épicerie casher</span></a>
     </div>
   </div>
 
@@ -2556,7 +2559,7 @@ document.addEventListener('keydown',function(e){ var lb=document.getElementById(
         <li><a href="#soirees">Soirées à thème</a></li>
         <li><a href="#winebar"><span data-key="nav_winebar">Wine Bar</span></a></li>
         <li><a href="#horaires"><span data-key="nav_horaires">Horaires</span></a></li>
-        <li><a href="https://lepiceriedugout.com" target="_blank">Boutique en ligne</a></li>
+        <li><a href="/casher/"><span data-key="nav_casher">Épicerie casher</span></a></li>
       </ul>
       <div class="footer-social-row">
         <a href="https://www.instagram.com/lepiceriedugoutsbh/" class="social-btn" target="_blank">IG</a>
@@ -3179,6 +3182,8 @@ var LANG = {
     "nav_winebar": "Wine Bar",
     "nav_horaires": "Horaires",
     "nav_contact": "Contact",
+    "nav_casher": "Épicerie casher",
+    "casher_cta": "Notre épicerie casher en ligne →",
     "nav_reserver": "Réserver 💬",
 
     // Hero
@@ -3384,6 +3389,8 @@ var LANG = {
     "nav_winebar": "Wine Bar",
     "nav_horaires": "Opening Hours",
     "nav_contact": "Contact",
+    "nav_casher": "Kosher shop",
+    "casher_cta": "Our kosher shop online →",
     "nav_reserver": "Book 💬",
 
     // Hero
